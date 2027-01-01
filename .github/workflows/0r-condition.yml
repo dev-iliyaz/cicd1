@@ -1,0 +1,9 @@
+name: Or Condition Demo
+on: push
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run for Iliyaz or Javahometech
+        if: github.actor == 'dev-iliyaz' || github.actor == 'javahometech'
+        run: echo "It is triggered by either dev-iliyaz or Javahometech"
